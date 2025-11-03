@@ -1,12 +1,8 @@
-package lotto.domain;
+package lotto;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
 import java.util.List;
-import lotto.Lotto;
-import lotto.LottoResult;
-import lotto.Rank;
-import lotto.WinningNumbers;
 import org.junit.jupiter.api.Test;
 
 class LottoResultTest {
